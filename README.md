@@ -39,7 +39,7 @@ go build -o okd-release-watcher ./cmd/okd-release-watcher
 ./okd-release-watcher report --include-healthy
 
 # Custom streams
-./okd-release-watcher report --streams 4.22.0-0.okd-scos-nightly,5.0.0-0.okd-scos-nightly
+./okd-release-watcher report --streams 5.1.0-0.okd-scos-nightly,5.2.0-0.okd-scos-nightly
 
 # JSON output (for AI agents or scripts)
 ./okd-release-watcher report --json
@@ -68,8 +68,12 @@ docker run okd-release-watcher report
 
 | Stream | Description |
 |--------|-------------|
-| `4.22.0-0.okd-scos-nightly` | OKD SCOS 4.22 nightly builds |
 | `5.0.0-0.okd-scos-nightly` | OKD SCOS 5.0 nightly builds |
+| `5.0.0-0.okd-scos` | OKD SCOS 5.0 CI builds |
+| `5.1.0-0.okd-scos-nightly` | OKD SCOS 5.1 nightly builds |
+| `5.1.0-0.okd-scos` | OKD SCOS 5.1 CI builds |
+| `5.2.0-0.okd-scos-nightly` | OKD SCOS 5.2 nightly builds |
+| `5.2.0-0.okd-scos` | OKD SCOS 5.2 CI builds |
 
 ## Report Output
 

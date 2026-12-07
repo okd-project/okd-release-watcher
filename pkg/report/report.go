@@ -31,6 +31,8 @@ var DefaultStreams = []string{
 	"5.0.0-0.okd-scos",
 	"5.1.0-0.okd-scos-nightly",
 	"5.1.0-0.okd-scos",
+	"5.2.0-0.okd-scos-nightly",
+	"5.2.0-0.okd-scos",
 }
 
 type Options struct {
